@@ -20,7 +20,7 @@ When using both an ordinary-language account and a mathematical definition, conn
 
 ## Make scope and assumptions testable
 
-Explicitly state material assumptions, restrictions, exclusions, and operating conditions. Distinguish the general research problem from the subset actually investigated. Avoid silently extending an estimate, method, or empirical finding to settings excluded by the formulation. Where success requires an evaluation criterion, describe what it measures and how it relates to the target problem; detailed metric selection and implementation belong to `experiments.md`.
+Explicitly state material assumptions, restrictions, exclusions, and operating conditions. Distinguish the general research problem from the subset actually investigated. Avoid silently extending an estimate, method, or empirical finding to settings excluded by the formulation. Where success requires an evaluation criterion, describe what it measures and how it relates to the target problem; detailed metric selection and implementation belong to `experiments.md`. When evaluation criteria constitute a benchmark contribution, consult `benchmark.md` for their placement within the resource specification.
 
 Place each assumption or restriction where readers can identify the definition or claim it limits; introduce it before relying on it, or provide an explicit reference when it is established elsewhere.
 

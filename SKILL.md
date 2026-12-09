@@ -106,6 +106,7 @@ The definitions, directive semantics, and workflow above apply throughout. **Ref
 | Writing, diagnosing, or substantially revising an Abstract or summary paragraph | `references/abstract.md` |
 | Writing, diagnosing, or substantially revising Related Work or a literature-positioning passage | `references/related-work.md` |
 | Defining or auditing a research task, formal problem, assumptions, inputs, or outputs | `references/problem.md` |
+| Writing, diagnosing, or substantially revising the description of a benchmark or dataset as a research contribution | `references/benchmark.md` |
 | Writing, diagnosing, or substantially revising a Method, Model, or Approach section; describing architecture, pretrained weights, learned/frozen components, or training objectives; **or proposing or evaluating a name for a method** | `references/method.md` |
 | Planning, writing, or auditing an empirical study, experimental setup, metrics, data handling, or evaluation protocol; training settings, model selection, search budgets, or computational-efficiency evaluation | `references/experiments.md` |
 | Writing, diagnosing, or interpreting an empirical Results or Findings section, or planning or analyzing output-specific errors such as a confusion matrix | `references/results.md` |
@@ -113,7 +114,7 @@ The definitions, directive semantics, and workflow above apply throughout. **Ref
 | Writing, diagnosing, or substantially revising a Conclusion or closing summary | `references/conclusion.md` |
 | Systematic diagnosis, reverse outlining, or a structured reader-difficulty report | `references/diagnosis.md` |
 | Writing or substantially revising an implementation-ready pre-experiment manuscript, or explicitly auditing design completeness | `references/pre-experiment.md` |
-| Planning draft page budgets and supporting material for a target venue, checking its submission requirements, or refining a completed manuscript | `references/submission.md` |
+| Planning draft page budgets or supporting material, checking submission requirements, compressing a manuscript to meet a length limit, or refining a completed manuscript for submission | `references/submission.md` |
 | Establishing notation conventions, resolving symbol ambiguity, or changing symbol identities | `references/notation.md` |
 | Substantive scientific revisions, protected-element checks, or comparing original and revised versions | `references/verification.md` |
 

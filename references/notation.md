@@ -10,6 +10,16 @@ Notation helps readers recognize **which mathematical object a symbol denotes an
 - If a symbol is overloaded, identify which equations, definitions, figure labels, prose descriptions, and cross-references belong to **each semantic role**. Rename only the relevant role. Do not run a global string replacement.
 - Treat a consequential renaming as a **Semantic** change under `SKILL.md`. Document the reason and all affected scientific elements, and verify every occurrence semantically. Follow `references/verification.md` for the authoritative `approved_changes.txt` syntax and verification procedure.
 
+## Introduce notation only where it serves a purpose
+
+Before introducing or retaining a symbol, check whether it is needed to express a relationship, support subsequent reasoning, or identify an object consistently.
+
+When a symbol is defined but has no meaningful subsequent use within the relevant reading scope, **consider** expressing the concept in words instead. Detailed mathematical specifications in supporting material may retain their own notation.
+
+When removing or relocating notation, check all remaining uses in prose, equations, figures, and tables, including supporting material that relies on the definition. Every symbol needed to understand the main paper **must** have a recoverable definition available to its intended reader.
+
+Verify that replacing notation with words preserves the mathematical meaning and that removing a definition does not leave unresolved or ambiguous references.
+
 ## Choose a convention only when needed
 
 Notation conventions **should** follow established usage in the target venue, field, and central prior work, then the manuscript's existing consistent practice; use the table below as a tie-breaker when a choice remains unresolved. Record any adopted or changed notation convention in the edit change log, not as a typographic-convention statement in the paper. Explain the **meaning** of notation in the manuscript when readers need that explanation; do not insert prose merely to justify font choices. 
@@ -34,3 +44,5 @@ Notation conventions **should** follow established usage in the target venue, fi
 ## Sources and applicability
 
 Goodfellow, Bengio & Courville, *Deep Learning* (2016), for common machine-learning notation; ISO 80000-2 for mathematical signs and symbols in science and technology. These are reference points rather than a mandate overriding a journal's or discipline's convention.
+
+The guidance on unused notation and checking definitions after removal is a practical editorial application of semantic coherence, not a convention prescribed by these sources.

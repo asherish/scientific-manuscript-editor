@@ -46,7 +46,13 @@ In the Introduction, orient the reader to what the figure demonstrates and how i
 
 ## Write captions that stand on their own
 
-Make the figure or table identifiable without forcing the reader to search the main text for its subject: describe the compared quantities or entities, meaningful conditions, units, encodings, and interpretation aids at the detail needed for correct reading. The text should develop the implication rather than mechanically repeat every plotted mark.
+A caption **should** complement the visual rather than transcribe it. Together, the visual and caption should identify the subject, compared entities or quantities, relevant conditions, units, and encodings at the detail needed for correct interpretation without unnecessary reference to the main text.
+
+Begin with an orienting statement that reflects the visual's purpose. A structural diagram may identify components or stages of a method; an overview may introduce its central idea; a results figure may state an evidence-supported takeaway. For example, “The three stages of the estimation procedure” identifies the subject of a process diagram.
+
+For multi-panel figures, explain what each panel contributes when its role is not apparent. Supply interpretation aids the visual does not communicate on its own, such as definitions, conditions, encodings, or the status of illustrative values.
+
+Refer to elements by their visible labels when those labels identify them unambiguously. Avoid repeating labels or adding positional descriptions that provide no further help. Retain explanations needed for independent interpretation, including qualifications that distinguish illustrations from empirical findings. The surrounding prose should develop the implications rather than mechanically repeat the visual.
 
 **Two- or three-word bold takeaway tag:** When a concise, evidence-supported result would help a reader scanning the figures, consider starting the caption with a bold 2–3-word label. Examples include **Linear scaling.**, **Improved recall.**, and **Consistent performance gains.** These are illustrative labels, not claims about any particular experiment.
 
@@ -64,11 +70,14 @@ Check the exported artifact as well as the working version: compare plotted valu
 
 ## Sources and applicability
 
+- MIT EECS Communication Lab, *Figure Design* — self-contained figures and captions and message-oriented caption openings: https://mitcommlab.mit.edu/eecs/commkit/figure-design/
 - Faloutsos, *MetaPaper v14* — early crown-jewel figure and optional short caption takeaway tags: https://www.cs.cmu.edu/~christos/MetaPaper/faloutsos_MetaPaper_v14.pdf
 - Faloutsos, *Lessons from 1K Rejected Research Papers* — reader attention and showing what a method achieves: https://www.cs.cmu.edu/~christos/MetaPaper/faloutsos_MetaPaper_1KR.pdf
 - Rougier, Droettboom, and Bourne (2014), *Ten Simple Rules for Better Figures* — audience, message, graphic construction, and medium: https://doi.org/10.1371/journal.pcbi.1003833
 - Weissgerber et al. (2015), *Beyond Bar and Line Graphs* — how aggregate plots can conceal very different data distributions: https://doi.org/10.1371/journal.pbio.1002128
 - Whitesides (2004), *Whitesides' Group: Writing a Paper* — organizing and revising the argument around data, tables, and figures: https://doi.org/10.1002/adma.200400767
+
+The MIT guidance supports self-contained figures and message-oriented captions; the orienting-statement, panel, and interpretation-aid progression above is an editorial application, not a required sequence or a rule that every visual needs a result claim.
 
 Faloutsos offers field-oriented writing heuristics, not mandatory publication rules or evidence that a particular figure placement will always succeed. Prefer truthful, reviewable graphics over persuasive showmanship.
 

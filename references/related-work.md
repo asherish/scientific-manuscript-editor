@@ -4,9 +4,28 @@ Related Work helps readers judge **what prior research established, what remains
 
 ## Organize around scientific relationships
 
-Organize the literature around relationships that matter to the present argument. Group studies by their research problems, assumptions, methodological ideas, or evidence, and explain why each group is relevant before describing representative findings. This lets readers compare approaches without memorizing an unstructured sequence of citations. Grouping should clarify scientific relationships.
+Give each literature-positioning passage a central purpose, such as establishing a research gap, explaining the basis for an approach, or showing how the present study extends existing evidence. A catalogue of related studies is not a sufficient purpose.
+
+When organizing prior work, distinguish two useful dimensions of relevance:
+
+- **Shared research problem:** Studies that share an objective, task, input, output, intermediate objective, assumption, or evaluation target. These comparisons help establish the contribution relative to the closest alternatives.
+- **Shared methodological idea:** Studies that use related principles or techniques, possibly for different problems. These connections help explain the intellectual basis of the approach and how it has been adapted.
+
+Check whether either dimension has been overlooked when it matters to the contribution. A method-centered review can miss studies that address the same problem through different techniques, while a problem-centered review can obscure important methodological foundations.
+
+Retain detailed explanations of adopted techniques where readers need them, and cite their sources there. The Related Work discussion **should** focus on the relationship between those techniques and the present contribution.
 
 Use multiple relevant sources when making claims about a research direction. One convenient paper rarely establishes the limits of an entire literature. Conversely, an extensive citation list is not evidence of a complete review: prioritize sources that allow readers to evaluate the actual scientific comparison. Verify descriptions against the cited works, including the conditions under which their findings hold.
+
+## Develop comparisons rather than inventories
+
+Each paragraph or paragraph group **should** communicate a meaningful relationship between the present study and a group of prior studies. A useful progression is shared problem or methodological idea → representative studies → consequential similarities or differences → significance for the present study.
+
+Synthesize differences shared by multiple studies rather than repeating the same comparison for each citation. Where a common comparison dimension genuinely connects several groups, use it to develop a coherent section-level argument. Do not force distinct studies into a single contrast.
+
+Check whether the scientific relevance of each cited study or group is apparent. Replace vague statements of similarity or difference with specific comparisons and their implications. Remove descriptive material that neither establishes necessary context nor supports the comparison.
+
+When compressing the literature review, retain the comparisons needed to assess the central contribution. Additional comparisons may be moved to permitted supporting material under `submission.md`; verify that consequential attribution and citations remain intact.
 
 ## Position benchmarks and established protocols
 
@@ -26,9 +45,13 @@ When it aids scanning, **consider** placing the present method in the final colu
 
 ## Sources and applicability
 
+- Sharon Goldwater, *Writing research papers: content and organization* — section-level purpose, specific commonalities and differences, and their significance: https://homepages.inf.ed.ac.uk/sgwater/writing/content.html
+- Verdecchia and Bogner (2025), *Notes On Writing Effective Empirical Software Engineering Papers: An Opinionated Primer*, Section 3.5 — comparison-centered literature positioning and synthesis of related studies: https://arxiv.org/html/2506.11002v1
 - Webster and Watson (2002), *Analyzing the Past to Prepare for the Future: Writing a Literature Review* — synthesizing literature around concepts rather than a sequence of authors: https://aisel.aisnet.org/misq/vol26/iss2/3/
 - Faloutsos, *MetaPaper v14* — comparison matrices as a reader aid; adapt its persuasive framing to neutral, source-verified comparisons: https://www.cs.cmu.edu/~christos/MetaPaper/faloutsos_MetaPaper_v14.pdf
 - Peyton Jones, *How to Write a Great Research Paper* — fair acknowledgment of prior work: https://john.cs.olemiss.edu/~hcc/researchMethods/2016spr/notes/PeytonJones/Writing_paper_handout.pdf
 - Ulmer et al. (2022), *Experimental Standards for Deep Learning in Natural Language Processing Research* — experimental comparisons and reporting standards relevant to benchmarks and prior systems: https://aclanthology.org/2022.findings-emnlp.196/
+
+Goldwater and Verdecchia and Bogner offer educational writing guidance; the two dimensions of relevance and the paragraph progression above adapt their comparison-centered principles rather than prescribing a universal taxonomy or fixed paragraph template.
 
 Ulmer et al. focuses on deep-learning NLP; adapt its benchmark guidance to the actual field. Faloutsos's matrix is a presentation heuristic, not a license to omit citations or to overstate comparative advantages.
