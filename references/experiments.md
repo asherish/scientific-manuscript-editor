@@ -2,6 +2,8 @@
 
 An Experimental Setup explains **what evidence a study can produce, why its comparisons are informative, and how its procedures can be reproduced or critically assessed**. The Experimental Setup **should** cover the procedures and evidence relevant to its actual computational, observational, simulation, or human-participant design.
 
+When a benchmark or dataset is itself a research contribution, use `benchmark.md` to explain the resource. Describe its study-specific use here without duplicating definitions already established in the resource specification.
+
 **Map the main claims to answerable experimental questions.** For each consequential contribution, identify the experimental question, the evidence needed to answer it, the conditions under which the answer would hold, and where the result will be reported. When several contributions need to be tracked across the manuscript, **consider** concise, stable labels linking the Introduction, experiments, Results, and Conclusion. A pre-experiment manuscript describes planned evidence rather than findings.
 
 ## Organize the setup around questions and design choices
