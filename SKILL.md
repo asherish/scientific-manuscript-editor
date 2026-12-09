@@ -1,5 +1,5 @@
 ---
-name: scientific-manuscript-editor
+name: scientific-writing-partner
 description: >-
   Use when the user asks to write a scientific manuscript from research materials;
   diagnose its scientific argument, structure, or readability; revise, reorganize,
@@ -9,7 +9,7 @@ description: >-
   paragraph writing and scientific safeguards without inventing research content.
 ---
 
-# Scientific Manuscript Editor
+# Scientific Writing Partner
 
 ## 1. Purpose and principles
 
